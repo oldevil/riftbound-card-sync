@@ -1,0 +1,8 @@
+.venv/
+config.toml
+data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store

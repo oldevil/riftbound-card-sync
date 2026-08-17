@@ -1,0 +1,25 @@
+[riot]
+# 在 https://developer.riotgames.com/ 登录后复制 Development API Key。
+api_key = "RGAPI-请替换为你的Key"
+region = "americas"
+locale = "en"
+timeout_seconds = 30
+max_retries = 4
+
+[china]
+base_url = "https://lol-api.playloltcg.com"
+page_size = 500
+timeout_seconds = 30
+max_retries = 4
+
+[output]
+directory = "data"
+json_filename = "riftbound_cards.json"
+pretty_json = true
+
+[images]
+download = true
+concurrency = 8
+timeout_seconds = 60
+max_retries = 4
+skip_existing = true
